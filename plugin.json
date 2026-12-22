@@ -1,0 +1,15 @@
+{
+  "name": "Tatsukini-Neon-Drop-Trigger",
+  "id": "tatsukini-neon-drop-trigger",
+  "version": "1.0.0",
+  "apiVersion": 3,
+  "entry": "index.js",
+  "description": "NEON//SCOPE 插件：节拍 / build-up / drop 检测 + 自动动画触发。离线分析能量骤升点与爬升段，按设置挑选 Drop，自动写入时间轴动画动作（色差震动 / 光晕 / 曝光 / 模糊），由现有动画引擎在播放与导出时触发。",
+  "author": "Tatsukini",
+  "license": "AGPL-3.0-or-later",
+  "repository": "https://github.com/Tatsukini/Tatsukini-Neon-Drop-Trigger",
+  "permissions": ["modules"],
+  "keywords": ["visualizer", "drop", "build-up", "beat", "trigger", "animation"],
+  "entrypoints": { "main": "index.js" },
+  "depends": { "neon-scope": ">=0.1.4" }
+}

@@ -1,3 +1,5 @@
+适用范围：Canary 1222_04 起，必须具有插件清单列出的 API 3 扩展。
+
 # Tatsukini-Neon-Drop-Trigger
 
 NEON//SCOPE 插件：**节拍 / build-up / drop 检测 + 自动动画触发**（apiVersion 3）
